@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "StockPro2",
-    "slug": "StockPro2",
+    "name": "SmartMeds",
+    "slug": "SmartMeds",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
